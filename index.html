@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>マリオカートワールド 即時集計</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>マリオカートワールド 即時集計 </h1>
+
+</header>
+
+<main>
+
+
+    <div id="topLayout">
+
+
+        <!-- 順位入力 -->
+
+        <section id="rankInput">
+
+            <h2>順位入力</h2>
+
+            <div id="rankTableContainer"></div>
+
+        </section>
+
+
+
+        <!-- 現在順位 -->
+
+        <aside id="rightArea">
+
+
+            <section id="rankingPreview">
+
+
+                <h2>現在順位</h2>
+
+
+                <div id="rankingTable">
+
+                    現在順位がここに表示されます。
+
+                </div>
+
+
+            </section>
+
+
+        </aside>
+
+
+
+        <!-- コピー結果 -->
+
+        <section id="resultOutput">
+
+
+            <div id="resultArea">
+
+                <textarea
+                    id="resultText"
+                    readonly
+                    spellcheck="false"
+                    placeholder="ここに集計結果が表示されます。"
+                ></textarea>
+
+
+                <button id="copyButton">
+
+                    📋
+
+                </button>
+
+            </div>
+
+
+        </section>
+
+
+
+    </div>
+
+
+
+
+    <!-- 設定 -->
+
+    <section id="settings">
+
+
+        <h2>設定</h2>
+
+
+        <div id="settingsArea">
+
+
+            <div class="settingRow">
+
+
+                <div class="settingGroup">
+
+                    <h3>プレイヤー数</h3>
+
+                    <label>
+                        <input 
+                            type="radio" 
+                            name="playerCount" 
+                            value="12"
+                        >
+                        12人
+                    </label>
+
+
+                    <label>
+                        <input 
+                            type="radio" 
+                            name="playerCount" 
+                            value="24"
+                            checked
+                        >
+                        24人
+                    </label>
+
+
+                </div>
+
+
+
+                <div class="settingGroup">
+
+
+                    <h3>レース数</h3>
+
+
+                    <select id="raceCount">
+
+
+                        <option value="4">
+                            4
+                        </option>
+
+
+                        <option value="6">
+                            6
+                        </option>
+
+
+                        <option value="8">
+                            8
+                        </option>
+
+
+                        <option value="12" selected>
+                            12
+                        </option>
+
+
+                        <option value="16">
+                            16
+                        </option>
+
+
+                        <option value="24">
+                            24
+                        </option>
+
+
+                        <option value="32">
+                            32
+                        </option>
+
+
+                    </select>
+
+
+                </div>
+
+
+
+                <div class="settingGroup">
+
+
+                    <h3>1チーム人数</h3>
+
+
+                    <select id="teamSize">
+
+
+                        <option value="1">
+                            1
+                        </option>
+
+
+                        <option value="2" selected>
+                            2
+                        </option>
+
+
+                        <option value="3">
+                            3
+                        </option>
+
+
+                        <option value="4">
+                            4
+                        </option>
+
+
+                        <option value="6">
+                            6
+                        </option>
+
+
+                        <option value="8">
+                            8
+                        </option>
+
+
+                        <option value="12">
+                            12
+                        </option>
+
+
+                    </select>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <hr>
+
+
+
+            <h3>
+                チーム設定
+            </h3>
+
+
+
+            <table id="teamSettingTable">
+
+
+                <thead>
+
+                    <tr>
+
+                        <th>No</th>
+
+                        <th>タグ</th>
+
+                        <th>キー</th>
+
+                        <th>補正</th>
+
+                    </tr>
+
+                </thead>
+
+
+
+                <tbody>
+
+
+                </tbody>
+
+
+            </table>
+
+
+        </div>
+
+
+    </section>
+
+
+
+</main>
+
+<script src="js/main.js"></script>
+
+</body>
+
+</html>
